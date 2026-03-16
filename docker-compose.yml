@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  claude-sandbox:
+    build: .
+    container_name: claude-sandbox
+    env_file:
+      - C:\Users\SATYA\.sandbox\config.env
+    volumes:
+      - ./workspace:/workspace
+    ports:
+      - "3000:3000"
+    stdin_open: true
+    tty: true
